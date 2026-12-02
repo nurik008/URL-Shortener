@@ -96,14 +96,6 @@ Invoke-RestMethod -Uri "[http://127.0.0.1:8000/api/urls/](http://127.0.0.1:8000/
     } | ConvertTo-Json)
 ```
 
-### 4. Partial Update (`PATCH`)
-
-```powershell
-Invoke-RestMethod -Uri "[http://127.0.0.1:8000/api/urls/](http://127.0.0.1:8000/api/urls/)<short_code>/" `
-  -Method Patch `
-  -ContentType "application/json" `
-  -Body (@{ original_url = "[https://docs.djangoproject.com/en/stable/](https://docs.djangoproject.com/en/stable/)" } | ConvertTo-Json)
-```
 
 ## Pushing to GitHub (PowerShell)
 
